@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2026-11-28T14:52:39Z",
+    "generated_at": "2026-11-30T17:58:46Z",
     "count": 234
   },
   "images": [
@@ -403,7 +403,7 @@
       "homepage": "https://www.debian.org/",
       "checksum": {
         "algorithm": "sha512",
-        "value": "d597a8b422a0fa7f7cf1a0477d23be7f7514f32e57ccb8d0c69156e1be4a7e1712fb64aee6298520d70aa573b801d0cfe3392ab5de39829728760c0cf99ef4ec"
+        "value": "2be00f35e3004397f884aa62727c6e5821a4e1977ea11fd6d981b9478c9b33244251fa9fed664b2801407757459ec6f34f48b677c602adb84facbb0b243e6159"
       },
       "eol": {
         "standard": "2028-06-30",
@@ -429,7 +429,7 @@
       "homepage": "https://www.debian.org/",
       "checksum": {
         "algorithm": "sha512",
-        "value": "1e8651e41b5cd07cd0f9ee63aa72dffe28afe8f2f197f0b340576f43df8f10c4bf8352d3f8630e9a99b225802f2c2fdb25ac17e7182310a4a181fa4a7880c889"
+        "value": "8095e88de3058b700bca903c4df036c4c428a56ba560f4bebfe3f66a914367f294d6d59d74801b5533aeddb653f940892d172631054339ac871fbcaa830e5a19"
       },
       "eol": {
         "standard": "2028-06-30",
@@ -455,7 +455,7 @@
       "homepage": "https://www.debian.org/",
       "checksum": {
         "algorithm": "sha512",
-        "value": "562a4614952657a6ab8a89cda56eaf1bc85c8dfea51155184267bb6b6361eff215baf6afa2f8c2c8c2bad328ac6c30eead80664286ef4c8538368aeb7f87104f"
+        "value": "34df5beb4e112480ee30c205083cc0890ca2b9f27471b15dcf183799c3c5a547ce0b5fa75fcf1447a353ba077a9da1fee2820ef147027a977c57ffc3f8fe7af0"
       },
       "eol": {
         "standard": "2030-06-30",
@@ -481,7 +481,7 @@
       "homepage": "https://www.debian.org/",
       "checksum": {
         "algorithm": "sha512",
-        "value": "bf83391b5a7b0c6bb33312befe7b092286b719544dd25d62f4acda627841ad192ab252c32d4e756419c276f8ec6e72dae53c917234475bcc687fc7d6fa919e99"
+        "value": "cb7b8eeebba4ba932fbae212e4753d01ea6df1886d896ce8aee90200744bae7ef9b737de117ac9c3fd89b65a1c282f0fbaf3143769d00c619390c9c3117c052f"
       },
       "eol": {
         "standard": "2030-06-30",
@@ -817,11 +817,11 @@
       "edition": "DVD",
       "arch": "x86_64",
       "release_type": "rolling",
-      "url": "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261124.0-x86_64-dvd1.iso",
+      "url": "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso",
       "homepage": "https://www.centos.org/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "ca10afabe302b84ba5f4616d451df6694394afe4689cc81c1f014f0f5b89773a"
+        "value": "4a3c0b0c6da386907cac3ab0a5d334a9d954aa24177101fafa21d5f5e8a50269"
       },
       "eol": {
         "standard": "2027-05-31",
@@ -843,11 +843,11 @@
       "edition": "DVD",
       "arch": "x86_64",
       "release_type": "rolling",
-      "url": "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261124.0-x86_64-dvd1.iso",
+      "url": "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso",
       "homepage": "https://www.centos.org/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "17cec1c482bafca469dba52ab1d5df5bc48be30c3798de83606deab70c06237e"
+        "value": "de83f1cd4a1b14df20cc649b08356091c40d15815f3f30276ca0f3b320a28a7d"
       },
       "eol": {
         "standard": "2030-05-31",
@@ -3212,11 +3212,11 @@
       "edition": "DVD",
       "arch": "aarch64",
       "release_type": "rolling",
-      "url": "https://mirror.stream.centos.org/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261124.0-aarch64-dvd1.iso",
+      "url": "https://mirror.stream.centos.org/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso",
       "homepage": "https://www.centos.org/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "9a2c7cd878d0767fe275905da150c098c67c8cb1898d2af83af24570fa2dc2ea"
+        "value": "3a2ad45f816193538459f1a5fabcf6a041347ffb43d3df27677eb1297bec62b0"
       },
       "eol": {
         "standard": "2027-05-31",
@@ -3238,11 +3238,11 @@
       "edition": "DVD",
       "arch": "aarch64",
       "release_type": "rolling",
-      "url": "https://mirror.stream.centos.org/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261124.0-aarch64-dvd1.iso",
+      "url": "https://mirror.stream.centos.org/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-dvd1.iso",
       "homepage": "https://www.centos.org/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "0b7c0e7d76f4ff7fa3f9a26edc794b74c0f4c277ecf66ed1493a0d1eb4c778b7"
+        "value": "8e659b5bbaad57ff30a3c31c66a0bd68ddda16e260aa85b611399c3c94aa92fc"
       },
       "eol": {
         "standard": "2030-05-31",
