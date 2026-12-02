@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2026-11-30T17:58:46Z",
+    "generated_at": "2026-12-02T00:49:52Z",
     "count": 234
   },
   "images": [
@@ -612,7 +612,7 @@
         "is_rolling": false,
         "note": "Approximate EOL"
       },
-      "status": "supported",
+      "status": "eol",
       "format": "iso",
       "image_type": "iso"
     },
@@ -1454,7 +1454,7 @@
         "is_rolling": false,
         "note": "Approximate EOL"
       },
-      "status": "supported",
+      "status": "eol",
       "checksum": {
         "algorithm": "sha256",
         "value": "846574c8a97cd2d8dc1f231062d73107cc85cbbbda56335e264a46e3a6c8ab2f"
@@ -1479,7 +1479,7 @@
         "is_rolling": false,
         "note": "Approximate EOL"
       },
-      "status": "supported",
+      "status": "eol",
       "checksum": {
         "algorithm": "sha256",
         "value": "66031aea9ec61e6d0d5bba12b9454e80ca94e8a79c913d37ded4c60311705b8b"
@@ -4481,7 +4481,7 @@
         "is_rolling": false,
         "note": "Approximate EOL"
       },
-      "status": "supported",
+      "status": "eol",
       "format": "iso",
       "image_type": "iso"
     },
@@ -4505,7 +4505,7 @@
         "extended": null,
         "is_rolling": false
       },
-      "status": "supported",
+      "status": "eol",
       "format": "iso",
       "image_type": "iso"
     },
@@ -4529,7 +4529,7 @@
         "extended": null,
         "is_rolling": false
       },
-      "status": "supported",
+      "status": "eol",
       "format": "iso",
       "image_type": "iso"
     },
