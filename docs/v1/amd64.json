@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2026-12-02T00:49:52Z",
+    "generated_at": "2026-12-02T00:51:02Z",
     "count": 136
   },
   "images": [
@@ -1190,7 +1190,7 @@
       "release_type": "rolling",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cloud.centos.org/centos/10-stream/x86_64/images/CentOS-Stream-GenericCloud-10-20261124.0.x86_64.qcow2",
+      "url": "https://cloud.centos.org/centos/10-stream/x86_64/images/CentOS-Stream-GenericCloud-10-20261130.0.x86_64.qcow2",
       "homepage": "https://www.centos.org/centos-stream/",
       "eol": {
         "standard": "2030-05-31",
@@ -1201,7 +1201,7 @@
       "status": "supported",
       "checksum": {
         "algorithm": "sha256",
-        "value": "66de9ff6dbfee457c672c005778d8b6e37c6e01260af31135b6830e02613889c"
+        "value": "8eef589b5934dd8b3b96fc974a3b5a3d9b47fbf864ea08f9f1f82de13a09615f"
       }
     },
     {
@@ -1215,7 +1215,7 @@
       "release_type": "rolling",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-GenericCloud-9-20261124.0.x86_64.qcow2",
+      "url": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-GenericCloud-9-20261130.0.x86_64.qcow2",
       "homepage": "https://www.centos.org/centos-stream/",
       "eol": {
         "standard": "2027-05-31",
@@ -1226,7 +1226,7 @@
       "status": "supported",
       "checksum": {
         "algorithm": "sha256",
-        "value": "ff634dc597a8e19ac04eeca177701edf6e4b6d7caa95d56a741d67ca8be1d014"
+        "value": "f15b66ceb85e6ccba19f0b06a5783e3e519a9713a641d4ac1711a042b0344365"
       }
     },
     {
