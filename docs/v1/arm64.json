@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2026-12-02T00:51:02Z",
+    "generated_at": "2026-12-05T15:00:45Z",
     "count": 98
   },
   "images": [
@@ -372,11 +372,11 @@
       "release_type": "stable",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cdn.amazonlinux.com/al2023/os-images/latest/kvm-arm64/al2023-kvm-2023.12.20261127.0-kernel-6.1-arm64.xfs.gpt.qcow2",
+      "url": "https://cdn.amazonlinux.com/al2023/os-images/latest/kvm-arm64/al2023-kvm-2023.12.20261204.0-kernel-6.1-arm64.xfs.gpt.qcow2",
       "homepage": "https://aws.amazon.com/linux/amazon-linux-2023/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "f992074c9cc3f8b240869bdeabdbf76796f436d289a43d94dbe5d8d77a30cfc2"
+        "value": "bee99cf44205c0c7e1ffd52a241bccdf821bdd14fc4a4913d5266c95ac775e61"
       },
       "eol": {
         "standard": "2027-06-30",
@@ -1517,14 +1517,14 @@
       "edition": "Cloud image",
       "arch": "arm64",
       "release_type": "stable",
-      "url": "https://cloud-images.ubuntu.com/resolute/20261108/resolute-server-cloudimg-arm64.img",
+      "url": "https://cloud-images.ubuntu.com/resolute/20261129/resolute-server-cloudimg-arm64.img",
       "homepage": "https://ubuntu.com/",
       "image_type": "cloud-image",
       "format": "qcow2",
       "codename": "Resolute Raccoon",
       "checksum": {
         "algorithm": "sha256",
-        "value": "cf3b8472b84e7de37cdc2d2e9a9bf82b3edf0ab97113a1422eff048f26688e2f"
+        "value": "acb311a9343b123eab094ffd2bc21ba29dea96a39d40f24f0aff3feef1492a89"
       },
       "eol": {
         "standard": "2031-05-29",
