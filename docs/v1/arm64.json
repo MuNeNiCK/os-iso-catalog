@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2026-12-05T15:00:45Z",
+    "generated_at": "2026-12-08T17:30:51Z",
     "count": 98
   },
   "images": [
@@ -97,7 +97,7 @@
       "homepage": "https://www.debian.org/",
       "checksum": {
         "algorithm": "sha512",
-        "value": "cb7b8eeebba4ba932fbae212e4753d01ea6df1886d896ce8aee90200744bae7ef9b737de117ac9c3fd89b65a1c282f0fbaf3143769d00c619390c9c3117c052f"
+        "value": "4dae67fa91a9e0e01d1cb541e44a69fd0c85cf7f5fcab16d009193c296c1e6b96263a282063069a7dc1c72404ca54cd3f17698c666eee01f55d76d5a28f2a816"
       },
       "eol": {
         "standard": "2030-06-30",
@@ -172,7 +172,7 @@
       "release_type": "rolling",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cloud.centos.org/centos/10-stream/aarch64/images/CentOS-Stream-GenericCloud-10-20261130.0.aarch64.qcow2",
+      "url": "https://cloud.centos.org/centos/10-stream/aarch64/images/CentOS-Stream-GenericCloud-10-20261207.0.aarch64.qcow2",
       "homepage": "https://www.centos.org/centos-stream/",
       "eol": {
         "standard": "2030-05-31",
@@ -183,7 +183,7 @@
       "status": "supported",
       "checksum": {
         "algorithm": "sha256",
-        "value": "a1e5d5ff7fcdff2d46cfc3c8297d9346f2587e59f801318fd8cb49425b4043af"
+        "value": "32eacbff8c8a637ea62a7f4ee77ebde530091d611d313bc405823b7f0b4ce095"
       }
     },
     {
