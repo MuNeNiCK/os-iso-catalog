@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2026-12-08T17:30:51Z",
+    "generated_at": "2026-12-09T19:48:05Z",
     "count": 59
   },
   "images": [
@@ -147,7 +147,7 @@
       "homepage": "https://www.debian.org/",
       "checksum": {
         "algorithm": "sha512",
-        "value": "2be00f35e3004397f884aa62727c6e5821a4e1977ea11fd6d981b9478c9b33244251fa9fed664b2801407757459ec6f34f48b677c602adb84facbb0b243e6159"
+        "value": "8798aa4d5fcda63ffe818fd6bc3b8ee5d8837fe2a7346bebc3bf21fc7ee3935094417e649bb08a5678fb9303b30b2bf18d147da56c2447563f2a21471c5a6adf"
       },
       "eol": {
         "standard": "2028-06-30",
@@ -173,7 +173,7 @@
       "homepage": "https://www.debian.org/",
       "checksum": {
         "algorithm": "sha512",
-        "value": "8095e88de3058b700bca903c4df036c4c428a56ba560f4bebfe3f66a914367f294d6d59d74801b5533aeddb653f940892d172631054339ac871fbcaa830e5a19"
+        "value": "8fb40c025a9684d3ab0176e14879f5943384550d10d008f6b6439c16a269109625ebfa26471de76ffef665361467dfac4de0ef79bb52357bd185e9c7006ed169"
       },
       "eol": {
         "standard": "2028-06-30",
@@ -199,7 +199,7 @@
       "homepage": "https://www.debian.org/",
       "checksum": {
         "algorithm": "sha512",
-        "value": "2f6149e776a8d64b7d3d4625786ac51e0ce39804d1f8bfe4b6a38ad08b67d670d5812a2b1707294878312afad6dcce587b47d40b90954a467ad919204e9b2d78"
+        "value": "57c43b80ddfa1d097bbc97d4cade1b13e6804bbd292e529354a5abe492e43a4f9b215f38ec6229cd517621caa2970fba7905a3df5b7869de26faa42e5ad77795"
       },
       "eol": {
         "standard": "2030-06-30",
@@ -225,7 +225,7 @@
       "homepage": "https://www.debian.org/",
       "checksum": {
         "algorithm": "sha512",
-        "value": "4dae67fa91a9e0e01d1cb541e44a69fd0c85cf7f5fcab16d009193c296c1e6b96263a282063069a7dc1c72404ca54cd3f17698c666eee01f55d76d5a28f2a816"
+        "value": "926d2b1d837b0ea2fbca66cebf07344f3510762e18f3d0a21c7688cc9992a6f099d0a4e5cd6ad28c8e0a45cc40f6849e5c9f46a61c392199ecade94a27bc92fc"
       },
       "eol": {
         "standard": "2030-06-30",
@@ -296,7 +296,7 @@
       "release_type": "rolling",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-GenericCloud-9-20261130.0.x86_64.qcow2",
+      "url": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-GenericCloud-9-20261208.0.x86_64.qcow2",
       "homepage": "https://www.centos.org/centos-stream/",
       "eol": {
         "standard": "2027-05-31",
@@ -307,7 +307,7 @@
       "status": "supported",
       "checksum": {
         "algorithm": "sha256",
-        "value": "f15b66ceb85e6ccba19f0b06a5783e3e519a9713a641d4ac1711a042b0344365"
+        "value": "b66a028bfb1a7381e021a31af56b02749d663043a82552ca0312c54885d80989"
       }
     },
     {
@@ -321,7 +321,7 @@
       "release_type": "rolling",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cloud.centos.org/centos/9-stream/aarch64/images/CentOS-Stream-GenericCloud-9-20261130.0.aarch64.qcow2",
+      "url": "https://cloud.centos.org/centos/9-stream/aarch64/images/CentOS-Stream-GenericCloud-9-20261208.0.aarch64.qcow2",
       "homepage": "https://www.centos.org/centos-stream/",
       "eol": {
         "standard": "2027-05-31",
@@ -332,7 +332,7 @@
       "status": "supported",
       "checksum": {
         "algorithm": "sha256",
-        "value": "3fc6e3e9d4088aafac356719e981de3714ad1281a19825fe112b7f1a1239d355"
+        "value": "a1528f9d817abc205cc89876f156aab3dd96c4693ceb4a602d0ac1923815a365"
       }
     },
     {
