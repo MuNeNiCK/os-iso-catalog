@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2026-12-11T22:43:09Z",
+    "generated_at": "2026-12-11T22:44:45Z",
     "count": 136
   },
   "images": [
@@ -1491,11 +1491,11 @@
       "release_type": "stable",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cdn.amazonlinux.com/al2023/os-images/latest/kvm/al2023-kvm-2023.12.20261210.0-kernel-6.1-x86_64.xfs.gpt.qcow2",
+      "url": "https://cdn.amazonlinux.com/al2023/os-images/latest/kvm/al2023-kvm-2023.12.20261211.0-kernel-6.1-x86_64.xfs.gpt.qcow2",
       "homepage": "https://aws.amazon.com/linux/amazon-linux-2023/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "dedbb4c30fd42e44f06af2afb16067a6762362d8196c34e08c62c2468f44c255"
+        "value": "f469a0384b9dc327e8d2bd876553d57d92eb45ccd54d3e9025ba9dfbb33f3113"
       },
       "eol": {
         "standard": "2027-06-30",

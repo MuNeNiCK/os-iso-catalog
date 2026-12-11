@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2026-12-11T22:43:09Z",
+    "generated_at": "2026-12-11T22:44:45Z",
     "count": 98
   },
   "images": [
@@ -372,11 +372,11 @@
       "release_type": "stable",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cdn.amazonlinux.com/al2023/os-images/latest/kvm-arm64/al2023-kvm-2023.12.20261210.0-kernel-6.1-arm64.xfs.gpt.qcow2",
+      "url": "https://cdn.amazonlinux.com/al2023/os-images/latest/kvm-arm64/al2023-kvm-2023.12.20261211.0-kernel-6.1-arm64.xfs.gpt.qcow2",
       "homepage": "https://aws.amazon.com/linux/amazon-linux-2023/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "3e70d2679f3e4ab4bb901ddcf7054d2030c6228ed07ce96078368ce237f05590"
+        "value": "7c2d70e010ffbe5b49fcffaddb851af388ce579daa30180edec2df0d17c701af"
       },
       "eol": {
         "standard": "2027-06-30",
@@ -927,11 +927,11 @@
       "edition": "DVD",
       "arch": "aarch64",
       "release_type": "rolling",
-      "url": "https://mirror.stream.centos.org/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-dvd1.iso",
+      "url": "https://mirror.stream.centos.org/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261207.0-aarch64-dvd1.iso",
       "homepage": "https://www.centos.org/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "8e659b5bbaad57ff30a3c31c66a0bd68ddda16e260aa85b611399c3c94aa92fc"
+        "value": "2b686a5f055847c07ff29c9ed27bef7e2d34643580b11eea3b629726d6aada6a"
       },
       "eol": {
         "standard": "2030-05-31",
