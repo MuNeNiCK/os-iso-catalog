@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2026-12-10T21:44:21Z",
+    "generated_at": "2026-12-11T22:43:09Z",
     "count": 59
   },
   "images": [
@@ -349,7 +349,7 @@
       "url": "https://download.fedoraproject.org/pub/fedora/linux/releases/43/Cloud/x86_64/images/Fedora-Cloud-Base-Generic-43-1.6.x86_64.qcow2",
       "homepage": "https://fedoraproject.org/",
       "eol": {
-        "standard": "2026-12-01",
+        "standard": "2026-12-02",
         "extended": null,
         "is_rolling": false,
         "note": "Approximate EOL"
@@ -374,7 +374,7 @@
       "url": "https://download.fedoraproject.org/pub/fedora/linux/releases/43/Cloud/aarch64/images/Fedora-Cloud-Base-Generic-43-1.6.aarch64.qcow2",
       "homepage": "https://fedoraproject.org/",
       "eol": {
-        "standard": "2026-12-01",
+        "standard": "2026-12-02",
         "extended": null,
         "is_rolling": false,
         "note": "Approximate EOL"
