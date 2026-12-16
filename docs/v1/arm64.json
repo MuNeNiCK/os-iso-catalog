@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2026-12-15T06:08:44Z",
+    "generated_at": "2026-12-16T06:06:51Z",
     "count": 98
   },
   "images": [
@@ -17,11 +17,11 @@
       "release_type": "stable",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cloud-images.ubuntu.com/jammy/20261213/jammy-server-cloudimg-arm64.img",
+      "url": "https://cloud-images.ubuntu.com/jammy/20261215/jammy-server-cloudimg-arm64.img",
       "homepage": "https://ubuntu.com/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "da58081ede3524e4807735659f93c34e5ca15a329a382f720bbc4ea0b7d3b0fb"
+        "value": "560b79faab2895c3b5f3d9f25596e076ff01b474febebbb214a857fa4cf0712e"
       },
       "eol": {
         "standard": "2027-06-01",
@@ -42,11 +42,11 @@
       "release_type": "stable",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cloud-images.ubuntu.com/noble/20261213/noble-server-cloudimg-arm64.img",
+      "url": "https://cloud-images.ubuntu.com/noble/20261215/noble-server-cloudimg-arm64.img",
       "homepage": "https://ubuntu.com/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "ea34206e23c020547e9545654f3ac9369bfd6e02b5d29e0686b143a14cbe73a7"
+        "value": "988fa609ca9078ab9374d7574adb0c86ff108340a1afd24e1131018dcf9fb6c5"
       },
       "eol": {
         "standard": "2029-05-31",
@@ -172,7 +172,7 @@
       "release_type": "rolling",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cloud.centos.org/centos/10-stream/aarch64/images/CentOS-Stream-GenericCloud-10-20261207.0.aarch64.qcow2",
+      "url": "https://cloud.centos.org/centos/10-stream/aarch64/images/CentOS-Stream-GenericCloud-10-20261215.0.aarch64.qcow2",
       "homepage": "https://www.centos.org/centos-stream/",
       "eol": {
         "standard": "2030-05-31",
@@ -183,7 +183,7 @@
       "status": "supported",
       "checksum": {
         "algorithm": "sha256",
-        "value": "32eacbff8c8a637ea62a7f4ee77ebde530091d611d313bc405823b7f0b4ce095"
+        "value": "e61113fa34640056a576675415ed0e0cd819d067d5b87e61fcb8eb72214badef"
       }
     },
     {
@@ -197,7 +197,7 @@
       "release_type": "rolling",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cloud.centos.org/centos/9-stream/aarch64/images/CentOS-Stream-GenericCloud-9-20261208.0.aarch64.qcow2",
+      "url": "https://cloud.centos.org/centos/9-stream/aarch64/images/CentOS-Stream-GenericCloud-9-20261215.0.aarch64.qcow2",
       "homepage": "https://www.centos.org/centos-stream/",
       "eol": {
         "standard": "2027-05-31",
@@ -208,7 +208,7 @@
       "status": "supported",
       "checksum": {
         "algorithm": "sha256",
-        "value": "a1528f9d817abc205cc89876f156aab3dd96c4693ceb4a602d0ac1923815a365"
+        "value": "b00e044f83936e7a23485aa0b93ebde629c8a8778a81f27411f8ec1fb79e355f"
       }
     },
     {
@@ -372,11 +372,11 @@
       "release_type": "stable",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cdn.amazonlinux.com/al2023/os-images/latest/kvm-arm64/al2023-kvm-2023.12.20261211.0-kernel-6.1-arm64.xfs.gpt.qcow2",
+      "url": "https://cdn.amazonlinux.com/al2023/os-images/latest/kvm-arm64/al2023-kvm-2023.12.20261215.0-kernel-6.1-arm64.xfs.gpt.qcow2",
       "homepage": "https://aws.amazon.com/linux/amazon-linux-2023/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "7c2d70e010ffbe5b49fcffaddb851af388ce579daa30180edec2df0d17c701af"
+        "value": "8ab4e187b1a7ca62a170b7dca0a693145930d9cbf2cb0fe98edd84a215f8a347"
       },
       "eol": {
         "standard": "2027-06-30",
