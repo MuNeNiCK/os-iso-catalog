@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2026-12-16T06:06:51Z",
+    "generated_at": "2026-12-17T06:07:21Z",
     "count": 59
   },
   "images": [
@@ -17,11 +17,11 @@
       "release_type": "stable",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cloud-images.ubuntu.com/jammy/20261215/jammy-server-cloudimg-amd64.img",
+      "url": "https://cloud-images.ubuntu.com/jammy/20261216/jammy-server-cloudimg-amd64.img",
       "homepage": "https://ubuntu.com/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "2ec8d719db9d0bd2888ab187737716e605a2051c5bbb78c7c9417a3bce4c1ddc"
+        "value": "9d01286c70ac21a4ba3753e207d972644c4da213d1e71daa26e5544e94a25c91"
       },
       "eol": {
         "standard": "2027-06-01",
@@ -42,11 +42,11 @@
       "release_type": "stable",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cloud-images.ubuntu.com/jammy/20261215/jammy-server-cloudimg-arm64.img",
+      "url": "https://cloud-images.ubuntu.com/jammy/20261216/jammy-server-cloudimg-arm64.img",
       "homepage": "https://ubuntu.com/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "560b79faab2895c3b5f3d9f25596e076ff01b474febebbb214a857fa4cf0712e"
+        "value": "ae4344fefc17c1d7aec5b86afd6e050c75c1b6d10c7192a34cf2240f26abbb83"
       },
       "eol": {
         "standard": "2027-06-01",

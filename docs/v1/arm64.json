@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2026-12-16T06:06:51Z",
+    "generated_at": "2026-12-17T06:07:21Z",
     "count": 98
   },
   "images": [
@@ -17,11 +17,11 @@
       "release_type": "stable",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cloud-images.ubuntu.com/jammy/20261215/jammy-server-cloudimg-arm64.img",
+      "url": "https://cloud-images.ubuntu.com/jammy/20261216/jammy-server-cloudimg-arm64.img",
       "homepage": "https://ubuntu.com/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "560b79faab2895c3b5f3d9f25596e076ff01b474febebbb214a857fa4cf0712e"
+        "value": "ae4344fefc17c1d7aec5b86afd6e050c75c1b6d10c7192a34cf2240f26abbb83"
       },
       "eol": {
         "standard": "2027-06-01",
@@ -927,11 +927,11 @@
       "edition": "DVD",
       "arch": "aarch64",
       "release_type": "rolling",
-      "url": "https://mirror.stream.centos.org/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261207.0-aarch64-dvd1.iso",
+      "url": "https://mirror.stream.centos.org/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261215.0-aarch64-dvd1.iso",
       "homepage": "https://www.centos.org/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "2b686a5f055847c07ff29c9ed27bef7e2d34643580b11eea3b629726d6aada6a"
+        "value": "3ecb0bfdf8f3988a39969622898fd295f4b507c13ad1b9a5b878ea936004b615"
       },
       "eol": {
         "standard": "2030-05-31",
