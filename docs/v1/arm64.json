@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2026-12-17T06:07:21Z",
+    "generated_at": "2026-12-18T06:07:30Z",
     "count": 98
   },
   "images": [
@@ -71,7 +71,7 @@
       "homepage": "https://www.debian.org/",
       "checksum": {
         "algorithm": "sha512",
-        "value": "8fb40c025a9684d3ab0176e14879f5943384550d10d008f6b6439c16a269109625ebfa26471de76ffef665361467dfac4de0ef79bb52357bd185e9c7006ed169"
+        "value": "b8b49b5b4aff738e0909652086de4d17c6f4018ea936e6ad415136a490315bf40a7b2e6b70dab81fc28f1dac462a88335d1334de02868a28ced292aa66308fa4"
       },
       "eol": {
         "standard": "2028-06-30",
@@ -97,7 +97,7 @@
       "homepage": "https://www.debian.org/",
       "checksum": {
         "algorithm": "sha512",
-        "value": "926d2b1d837b0ea2fbca66cebf07344f3510762e18f3d0a21c7688cc9992a6f099d0a4e5cd6ad28c8e0a45cc40f6849e5c9f46a61c392199ecade94a27bc92fc"
+        "value": "659b0c994ed75fc74aeeb1b199b25c584caac2128726546343165e9b5bf5598f838cd6ed72c0a8114498722b796bb5cb3b39fce2a7c435f7f431b3ba03b10a9d"
       },
       "eol": {
         "standard": "2030-06-30",
@@ -372,11 +372,11 @@
       "release_type": "stable",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cdn.amazonlinux.com/al2023/os-images/latest/kvm-arm64/al2023-kvm-2023.12.20261215.0-kernel-6.1-arm64.xfs.gpt.qcow2",
+      "url": "https://cdn.amazonlinux.com/al2023/os-images/latest/kvm-arm64/al2023-kvm-2023.12.20261217.0-kernel-6.1-arm64.xfs.gpt.qcow2",
       "homepage": "https://aws.amazon.com/linux/amazon-linux-2023/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "8ab4e187b1a7ca62a170b7dca0a693145930d9cbf2cb0fe98edd84a215f8a347"
+        "value": "df90d03b8a05c7373d50e69c4055094b88f0a6e1048e88f18e6862a969ce3042"
       },
       "eol": {
         "standard": "2027-06-30",
