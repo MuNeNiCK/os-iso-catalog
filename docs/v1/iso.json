@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2026-12-18T06:07:30Z",
+    "generated_at": "2026-12-19T06:06:48Z",
     "count": 173
   },
   "images": [
@@ -2251,11 +2251,11 @@
       "edition": "DVD",
       "arch": "aarch64",
       "release_type": "rolling",
-      "url": "https://mirror.stream.centos.org/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-dvd1.iso",
+      "url": "https://mirror.stream.centos.org/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261215.0-aarch64-dvd1.iso",
       "homepage": "https://www.centos.org/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "fcd6669d9ba8108739dc4102b5bb0fe5178dedfdaeeb83c530af8c3af7e31237"
+        "value": "f6329c9e6d078b24ea5d36f130ed5400b68e3c6a08256dd468b3078e176deb2a"
       },
       "eol": {
         "standard": "2027-05-31",
