@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2026-12-19T06:06:48Z",
-    "count": 59
+    "generated_at": "2026-12-19T06:08:31Z",
+    "count": 61
   },
   "images": [
     {
@@ -1051,6 +1051,54 @@
       },
       "eol": {
         "standard": "2028-06-01",
+        "extended": null,
+        "is_rolling": false
+      },
+      "status": "supported"
+    },
+    {
+      "id": "alpine-3.25-cloud-amd64",
+      "name": "Alpine Linux 3.25",
+      "category": "linux",
+      "distro": "alpine",
+      "version": "3.25",
+      "edition": "Cloud image",
+      "arch": "x86_64",
+      "release_type": "stable",
+      "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/cloud/alpine-3.25.1-x86_64-cloudinit-r0.qcow2",
+      "homepage": "https://alpinelinux.org/",
+      "image_type": "cloud-image",
+      "format": "qcow2",
+      "checksum": {
+        "algorithm": "sha512",
+        "value": "4d63904efaf98fa2ac46b15a5ba5260e961e8638c328705ff410aa7246211d4c68c91b736d2a442b562cf3521ea7428b107a08d97b7de60db2610db8fd5bf641"
+      },
+      "eol": {
+        "standard": "2028-11-01",
+        "extended": null,
+        "is_rolling": false
+      },
+      "status": "supported"
+    },
+    {
+      "id": "alpine-3.25-cloud-arm64",
+      "name": "Alpine Linux 3.25",
+      "category": "linux",
+      "distro": "alpine",
+      "version": "3.25",
+      "edition": "Cloud image",
+      "arch": "aarch64",
+      "release_type": "stable",
+      "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/cloud/alpine-3.25.1-aarch64-cloudinit-r0.qcow2",
+      "homepage": "https://alpinelinux.org/",
+      "image_type": "cloud-image",
+      "format": "qcow2",
+      "checksum": {
+        "algorithm": "sha512",
+        "value": "159a1f9902105e22e678798c7a5ab841c20373db275d5465ad7d9cef5b051673ade25f374c1a1c63ce7d75dd1f9e09b4b58158df9ad6a2a2582daa50ec48c8f1"
+      },
+      "eol": {
+        "standard": "2028-11-01",
         "extended": null,
         "is_rolling": false
       },
