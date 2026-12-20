@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2026-12-19T06:06:48Z",
+    "generated_at": "2026-12-20T06:06:36Z",
     "count": 199
   },
   "images": [
@@ -817,11 +817,11 @@
       "edition": "DVD",
       "arch": "x86_64",
       "release_type": "rolling",
-      "url": "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso",
+      "url": "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-dvd1.iso",
       "homepage": "https://www.centos.org/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "018cdb7598f40d74238ff5d85e1a2cc4a37baa3e116ad2848da099b52acbbf36"
+        "value": "e7f1991bdabb6dbb7cb1fdb0a746d6d60b8d45e5e5421a7ba9b4458bc345f160"
       },
       "eol": {
         "standard": "2027-05-31",
@@ -843,11 +843,11 @@
       "edition": "DVD",
       "arch": "x86_64",
       "release_type": "rolling",
-      "url": "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso",
+      "url": "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-dvd1.iso",
       "homepage": "https://www.centos.org/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "108b8940f2dd2fb307237b74da3f27e293714c3a1147f41728fad9f6a334640c"
+        "value": "644e0a870f81a7f133b54399ba9eba159c33e53dc3bd6aa3e093d73e63810427"
       },
       "eol": {
         "standard": "2030-05-31",
@@ -1847,11 +1847,11 @@
       "release_type": "stable",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cdn.amazonlinux.com/al2023/os-images/latest/kvm/al2023-kvm-2023.12.20261218.1-kernel-6.1-x86_64.xfs.gpt.qcow2",
+      "url": "https://cdn.amazonlinux.com/al2023/os-images/latest/kvm/al2023-kvm-2023.12.20261219.0-kernel-6.1-x86_64.xfs.gpt.qcow2",
       "homepage": "https://aws.amazon.com/linux/amazon-linux-2023/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "3f1c1e4e6c913d9c37eb853efb2758150c6981a879d97137a0602fc49caeff16"
+        "value": "b6cecd47f1f5c4012c490d6a975fa6135e71eb603b73793d8be6c7163ebd02ff"
       },
       "eol": {
         "standard": "2027-06-30",
@@ -1871,11 +1871,11 @@
       "release_type": "stable",
       "image_type": "cloud-image",
       "format": "qcow2",
-      "url": "https://cdn.amazonlinux.com/al2023/os-images/latest/kvm-arm64/al2023-kvm-2023.12.20261218.1-kernel-6.1-arm64.xfs.gpt.qcow2",
+      "url": "https://cdn.amazonlinux.com/al2023/os-images/latest/kvm-arm64/al2023-kvm-2023.12.20261219.0-kernel-6.1-arm64.xfs.gpt.qcow2",
       "homepage": "https://aws.amazon.com/linux/amazon-linux-2023/",
       "checksum": {
         "algorithm": "sha256",
-        "value": "82595ac4ca79b792bbe73e0ccfe825d36364d6ba1318617cd3fd61cbce8f2e04"
+        "value": "33c6fa143d98a6f5fff3c794e8670feb865f2b041a15a90373ecb424ba62ffd6"
       },
       "eol": {
         "standard": "2027-06-30",
