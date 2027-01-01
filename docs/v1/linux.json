@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2026-12-20T06:06:36Z",
+    "generated_at": "2027-01-01T06:07:37Z",
     "count": 199
   },
   "images": [
@@ -403,7 +403,7 @@
       "homepage": "https://www.debian.org/",
       "checksum": {
         "algorithm": "sha512",
-        "value": "f06282cbd7cff52406d93e1bf205ec41c0d841bbac9664fc32044b148bb96033fff736655b5dff045f887927c41973ba7a697198af8ed6a6bca4ff38872f9ef9"
+        "value": "dd95ad689aa249908361bd5f25a49a29e85ba78c76108892d2f0a00f118647663529a801057b02fb6de3b2737b340902ff0543a3dc8d4fff6e623ebe8d639808"
       },
       "eol": {
         "standard": "2028-06-30",
@@ -429,7 +429,7 @@
       "homepage": "https://www.debian.org/",
       "checksum": {
         "algorithm": "sha512",
-        "value": "b8b49b5b4aff738e0909652086de4d17c6f4018ea936e6ad415136a490315bf40a7b2e6b70dab81fc28f1dac462a88335d1334de02868a28ced292aa66308fa4"
+        "value": "da1a5c0af6d7f6bddff3607382439e95d0895bf7fa84e36ad1088cd396d4d76877eb1871136c4ebcd8457c2fe5a9e731526539442a8e6f9aa91878e7760380a9"
       },
       "eol": {
         "standard": "2028-06-30",
@@ -455,7 +455,7 @@
       "homepage": "https://www.debian.org/",
       "checksum": {
         "algorithm": "sha512",
-        "value": "9f1a8c1fbca490070086a4c815400a9e6da6815aabe14cc855f295177feb51b4d24eb88beeafcd8979231f7b0571b03cea264aa4a1c4eb8e18fcbcf8fb953c96"
+        "value": "4fdebd4ab7a53cbda68137f4831551c8d64b0560ec406506bce3d4ecd515b75353ded910e9eb051144d2ef2b4e74d05221c2e6eb5c5b29dcdc9e30ffb88d9ab4"
       },
       "eol": {
         "standard": "2030-06-30",
@@ -481,7 +481,7 @@
       "homepage": "https://www.debian.org/",
       "checksum": {
         "algorithm": "sha512",
-        "value": "659b0c994ed75fc74aeeb1b199b25c584caac2128726546343165e9b5bf5598f838cd6ed72c0a8114498722b796bb5cb3b39fce2a7c435f7f431b3ba03b10a9d"
+        "value": "b22017cc39ea72a1bdef489c3d0e2e71dff8742ab21117b7b4898c699a6592f7d4ccd958d56b26fde025af8d5473cf08f56e5e69c1ff4425d6a4ae00a37cc860"
       },
       "eol": {
         "standard": "2030-06-30",
