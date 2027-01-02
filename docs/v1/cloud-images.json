@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "v1",
-    "generated_at": "2027-01-01T06:07:37Z",
+    "generated_at": "2027-01-02T12:53:11Z",
     "count": 59
   },
   "images": [
@@ -147,7 +147,7 @@
       "homepage": "https://www.debian.org/",
       "checksum": {
         "algorithm": "sha512",
-        "value": "dd95ad689aa249908361bd5f25a49a29e85ba78c76108892d2f0a00f118647663529a801057b02fb6de3b2737b340902ff0543a3dc8d4fff6e623ebe8d639808"
+        "value": "78911737ac3bdec72df299797c7f4500b0f764b298f7644023622543cba5f9ffff5b2b63941da3d42566c417a8143925021c6a91587391626b47a4e2364e3e92"
       },
       "eol": {
         "standard": "2028-06-30",
@@ -173,7 +173,7 @@
       "homepage": "https://www.debian.org/",
       "checksum": {
         "algorithm": "sha512",
-        "value": "da1a5c0af6d7f6bddff3607382439e95d0895bf7fa84e36ad1088cd396d4d76877eb1871136c4ebcd8457c2fe5a9e731526539442a8e6f9aa91878e7760380a9"
+        "value": "4efbc03a8468e45a2482d4ae791fa4721744711446a5561f7868aac87296015d5735f12b86b5a8091e31d30459a576a44ed2e06f82dd00d0c56ec29e08cbebb7"
       },
       "eol": {
         "standard": "2028-06-30",
